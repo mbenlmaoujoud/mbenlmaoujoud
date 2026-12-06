@@ -1,13 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:7c3aed&height=180&section=header&text=YOUR%20NAME&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=DevSecOps%20%7C%20Platform%20Engineer%20%7C%20Kubernetes&descSize=18&descAlignY=52" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:7c3aed&height=180&section=header&text=Benlmaoujoud%20Mohamed&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=DevSecOps%20%7C%20Platform%20Engineer%20%7C%20Kubernetes&descSize=18&descAlignY=52" width="100%"/>
 
 <p align="center">
   <a href="https://leetops.dev">
     <img src="https://img.shields.io/badge/LeetOps-leetops.dev-00d4ff?style=for-the-badge&logo=kubernetes&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://linkedin.com/in/benlmaoujoud">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=7c3aed"/>
+  <img src="https://komarev.com/ghpvc/?username=mbenlmaoujoud&style=for-the-badge&color=7c3aed"/>
 </p>
 
 ---
@@ -16,7 +16,7 @@
 
 DevSecOps and platform engineer based in Rabat, Morocco, with an information security background from ENSIAS.
 
-For more than two years I have worked on infrastructure, cloud, automation and security. I was responsible for the infrastructure of a national justice digitalisation platform, and today I combine systems administration with red teaming and building internal security tools.
+I have worked on infrastructure, cloud, automation and security. 
 
 I like infrastructure that is reproducible, secure by default and easy for other engineers to work with.
 
@@ -87,7 +87,7 @@ A hands-on practice platform where you solve real Kubernetes problems on live cl
 ## Connect
 
 - LeetOps: [leetops.dev](https://leetops.dev)
-- LinkedIn: [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
-- GitHub: [github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- LinkedIn: [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/benlmaoujoud)
+- GitHub: [github.com/YOUR_GITHUB_USERNAME](https://github.com/mbenlmaoujoud)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:7c3aed&height=100&section=footer" width="100%"/>
